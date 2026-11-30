@@ -7,7 +7,7 @@ require (
 	github.com/smallstep/cli-utils v0.13.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
-	go.step.sm/crypto v0.92.0
+	go.step.sm/crypto v0.92.1
 )
 
 require (
@@ -36,5 +36,5 @@ require (
 	github.com/urfave/cli v1.22.17 // indirect
 	go.mongodb.org/mongo-driver v1.17.7 // indirect
 	golang.org/x/crypto v0.58.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
