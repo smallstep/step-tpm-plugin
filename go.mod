@@ -7,7 +7,7 @@ require (
 	github.com/smallstep/cli-utils v0.13.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
-	go.step.sm/crypto v0.94.0
+	go.step.sm/crypto v0.96.1
 )
 
 require (
